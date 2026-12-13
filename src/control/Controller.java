@@ -202,7 +202,7 @@ public class Controller {
         window.getBMoveL().addActionListener(new ActionListener(){
             @Override
             public void actionPerformed(ActionEvent e){
-                object.setModel(object.getModel().mul(new Mat4Transl(0,-0.1,0)));
+                object.setModel(object.getModel().mul(new Mat4Transl(0,0.1,0)));
                        
                 repaint(panel);
                 lastAction.add("L");
@@ -215,7 +215,7 @@ public class Controller {
         window.getBMoveR().addActionListener(new ActionListener(){
             @Override
             public void actionPerformed(ActionEvent e){
-                object.setModel(object.getModel().mul(new Mat4Transl(0,0.1,0)));
+                object.setModel(object.getModel().mul(new Mat4Transl(0,-0.1,0)));
                        
                 repaint(panel);
                 lastAction.add("R");

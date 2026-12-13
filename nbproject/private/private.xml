@@ -5,10 +5,11 @@
         <group>
             <file>file:/C:/Users/lgome/Documents/uni/computer%20graphics/Ej2/src/control/Controller.java</file>
             <file>file:/C:/Users/lgome/Documents/uni/computer%20graphics/Ej2/src/model/Renderer3D.java</file>
-            <file>file:/C:/Users/lgome/Documents/uni/computer%20graphics/Ej2/src/transforms/Cubic.java</file>
-            <file>file:/C:/Users/lgome/Documents/uni/computer%20graphics/Ej2/src/model/objects/Axis.java</file>
             <file>file:/C:/Users/lgome/Documents/uni/computer%20graphics/Ej2/src/view/Window.java</file>
             <file>file:/C:/Users/lgome/Documents/uni/computer%20graphics/Ej2/src/transforms/Mat4.java</file>
+            <file>file:/C:/Users/lgome/Documents/uni/computer%20graphics/Ej2/src/model/objects/CurveMesh.java</file>
+            <file>file:/C:/Users/lgome/Documents/uni/computer%20graphics/Ej2/src/model/objects/Mesh.java</file>
+            <file>file:/C:/Users/lgome/Documents/uni/computer%20graphics/Ej2/src/transforms/Cubic.java</file>
         </group>
     </open-files>
 </project-private>
